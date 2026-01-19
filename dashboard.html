@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý thời gian SV</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  <h2>Quản lý thời gian sinh viên</h2>
+</div>
+
+<div class="sidebar" id="sidebar">
+  <p><b>Thông tin sinh viên</b></p>
+  <p>MSSV: <span id="showMSSV"></span></p>
+  <p>Tên: Nguyễn Văn A</p>
+  <p>Lớp: CNTT01</p>
+  <button onclick="logout()">Log out</button>
+</div>
+
+<div class="content">
+  <h3>Tổng quan</h3>
+
+  <div class="cards">
+  <div class="card">
+    <h4>📅 Lịch</h4>
+    <p>Lịch học, điểm danh</p>
+    <a href="pages/lich.html">Xem chi tiết</a>
+  </div>
+
+  <div class="card">
+    <h4>✅ Việc cần làm</h4>
+    <p>Thể thao, tiết kiệm tiền</p>
+    <a href="pages/vieclam.html">Xem chi tiết</a>
+  </div>
+
+  <div class="card">
+    <h4>👤 Thông tin cá nhân</h4>
+    <p>MSSV, Tên, Lớp</p>
+    <a href="pages/thongtin.html">Xem chi tiết</a>
+  </div>
+</div>
+
+
+  <h3>🔔 Thông báo</h3>
+  <ul>
+    <li>Hạn đóng học phí: 30/09</li>
+    <li>Deadline bài tập C++: 05/10</li>
+    <li>Thông báo hằng ngày được cập nhật tại đây</li>
+    <li>!!!Học Phí Phải Nộp: 12.000.000/kỳ</li>
+  </ul>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Việc cần làm</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h2>✅ Việc cần làm</h2>
+
+<h3>🏃 Lịch tập thể thao</h3>
+<input id="thethao" placeholder="VD: Chạy bộ thứ 2,4,6">
+<button onclick="luuTheThao()">Lưu</button>
+<p id="hienthethao"></p>
+
+<hr>
+
+<h3>💰 Tiết kiệm tiền trong tháng</h3>
+
+<input type="number" id="ngay" placeholder="Ngày (1-31)">
+<input type="number" id="tien" placeholder="Số tiền (VNĐ)">
+<button onclick="themTietKiem()">Thêm</button>
+
+<ul id="danhsach"></ul>
+<p><b>Tổng tiền:</b> <span id="tong">0</span> VNĐ</p>
+<p id="thongbao"></p>
+<p><b>Tổng tiền:</b> <span id="tong">0</span> VNĐ</p>
+
+<a href="../dashboard.html">⬅ Quay lại</a>
+
+<script src="../js/vieclam.js"></script>
+</body>
+</html>

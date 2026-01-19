@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Lịch học</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="content">
+  <div class="lich-container">
+    <h2>📅 LỊCH HỌC TUẦN</h2>
+
+    <table class="lich-table">
+      <tr>
+        <th>Thứ</th>
+        <th>Môn học</th>
+        <th>Thời gian</th>
+        <th>Điểm danh</th>
+      </tr>
+
+      <tr>
+        <td>Thứ 2</td>
+        <td>SDI101m</td>
+        <td>12:30 - 14:45</td>
+        <td>
+          <select onchange="diemDanh('t2', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+        <td>SSA101</td>
+        <td>15:00 - 17:15</td>
+        <td>
+          <select onchange="diemDanh('t2', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Thứ 3</td>
+        <td>PRF193</td>
+        <td>12:30 - 14:45</td>
+        <td>
+          <select onchange="diemDanh('t3', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+        <td>CEA201</td>
+        <td>15:00 - 17:15</td>
+        <td>
+          <select onchange="diemDanh('t3', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Thứ 4</td>
+        <td>SSA101</td>
+        <td>12:30 - 14:45</td>
+        <td>
+          <select onchange="diemDanh('t4', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+        <td>MAE101</td>
+        <td>15:00 - 17:15</td>
+        <td>
+          <select onchange="diemDanh('t4', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Thứ 5</td>
+        <td>CEA201</td>
+        <td>12:30 - 14:45</td>
+        <td>
+          <select onchange="diemDanh('t5', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+        <td>SDI101m</td>
+        <td>15:00 - 17:15</td>
+        <td>
+          <select onchange="diemDanh('t5', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Thứ 6</td>
+        <td>MAE101</td>
+        <td>12:30 - 14:45</td>
+        <td>
+          <select onchange="diemDanh('t6', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Thứ 7</td>
+        <td>Kỹ năng mềm</td>
+        <td>8:00 - 10:00</td>
+        <td>
+          <select onchange="diemDanh('t7', this.value)">
+            <option value="">--Chưa điểm danh--</option>
+            <option value="Có mặt">Có mặt</option>
+            <option value="Vắng mặt">Vắng mặt</option>
+          </select>
+        </td>
+      </tr>
+
+    </table>
+
+    <p id="thongbao"></p>
+  </div>
+</div>
+
+
+<a href="../dashboard.html">⬅ Quay lại</a>
+
+<script s
